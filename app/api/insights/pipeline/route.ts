@@ -36,7 +36,7 @@ async function generateHotTopicArticle(
     : '（本次無專家逐字稿，依新聞標題分析）';
 
   const msg = await client.messages.create({
-    model: 'claude-sonnet-4-5',
+    model: 'claude-sonnet-4-6',
     max_tokens: 2000,
     messages: [{
       role: 'user',
@@ -81,7 +81,7 @@ async function generateVideoSummary(
   const client = getClient();
 
   const msg = await client.messages.create({
-    model: 'claude-sonnet-4-5',
+    model: 'claude-sonnet-4-6',
     max_tokens: 2000,
     messages: [{
       role: 'user',
